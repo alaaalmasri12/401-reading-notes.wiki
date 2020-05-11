@@ -35,5 +35,4 @@ when you encounter a new problem you have to do these steps
 2-plan
 3-divide
 4-practice
-# topic 4 how to think like a programmer
 
